@@ -14,6 +14,7 @@ export type IconComponent = ForwardRefExoticComponent<
 >;
 
 export function createIcon(name: string, nodes: IconNode, defaults: IconDefaults): IconComponent {
+  // biome-ignore lint/correctness/noComponentHookFactories: createIcon returns a stable component at module initialization.
   const Icon = forwardRef<SVGSVGElement, IconProps>(function Icon(
     {
       size = defaults.size,

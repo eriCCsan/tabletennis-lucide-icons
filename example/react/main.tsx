@@ -1,3 +1,4 @@
+// biome-ignore-all lint/correctness/noReactNativeRawText: this is a web React demo using valid HTML text nodes.
 import { useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import type { IconProps } from "tabletennis-lucide-icons/react";
